@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical & Health Website</title>
+
+  <!-- Remix Icon -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <header id="header">
+   <div class="container">
+    <nav class="nav">
+
+      <!-- Logo -->
+      <a href="#" class="nav__logo">
+        MedCare
+      </a>
+
+      <!-- Navigation Menu -->
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#hero" class="nav__link">Home</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#doctors" class="nav__link">Doctors</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <!-- Call to Action -->
+      <a href="#appointment" class="nav__btn">
+        Book Appointment
+      </a>
+
+      <!-- Mobile Menu Toggle -->
+<div class="nav__toggle" id="nav-toggle">
+  <i class="ri-menu-line"></i>
+</div>
+
+    </nav>
+  </div>
+</header>
+
+<main>
+ <section id="hero">
+  <div class="container">
+    <div class="hero">
+
+      <!-- Text Content -->
+      <div class="hero__content">
+
+        <span class="hero__tag">
+          Trusted Medical Care
+        </span>
+
+        <h1 class="hero__title">
+          Quality Healthcare<br />
+          You Can Rely On
+        </h1>
+
+        <p class="hero__description">
+          We provide professional medical services with experienced doctors,
+          modern facilities, and patient-centered care.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#appointment" class="btn btn--primary">
+            Book Appointment
+          </a>
+
+          <a href="#services" class="btn btn--outline">
+            Our Services
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Image Content -->
+      <div class="hero__image">
+        <img src="assets/images/hero-doctor.png" alt="Professional medical doctor" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <section id="services">
+    <!-- Medical services -->
+      <div class="container">
+
+    <!-- Section Header -->
+    <div class="section__header">
+      <span class="section__subtitle">Our Services</span>
+      <h2 class="section__title">
+        Comprehensive Medical Care
+      </h2>
+      <p class="section__description">
+        We offer a wide range of medical services to meet your healthcare needs
+        with professionalism and compassion.
+      </p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="services__grid">
+
+      <article class="service__card">
+        <div class="service__icon">
+          <i class="ri-stethoscope-line"></i>
+        </div>
+        <h3 class="service__title">General Consultation</h3>
+        <p class="service__text">
+          Professional diagnosis and treatment for common and complex health conditions.
+        </p>
+      </article>
+
+      <article class="service__card">
+        <div class="service__icon">
+          <i class="ri-heart-pulse-line"></i>
+        </div>
+        <h3 class="service__title">Cardiology</h3>
+        <p class="service__text">
+          Advanced heart care services using modern diagnostic and treatment methods.
+        </p>
+      </article>
+
+      <article class="service__card">
+        <div class="service__icon">
+          <i class="ri-microscope-line"></i>
+        </div>
+        <h3 class="service__title">Laboratory Tests</h3>
+        <p class="service__text">
+          Accurate laboratory testing to support effective diagnosis and treatment.
+        </p>
+      </article>
+
+    </div>
+
+  </div>
+  </section>
+
+ <section id="about">
+  <div class="container">
+    <div class="about">
+
+      <!-- Image -->
+      <div class="about__image">
+        <img src="assets/images/about-clinic.png" alt="Medical team in a clinic" />
+      </div>
+
+      <!-- Content -->
+      <div class="about__content">
+
+        <div class="section__header">
+          <span class="section__subtitle">About Us</span>
+          <h2 class="section__title">
+            Dedicated to Your Health and Well-Being
+          </h2>
+        </div>
+
+        <p class="about__text">
+          Our clinic is committed to delivering high-quality healthcare services
+          through experienced professionals, modern medical technology, and
+          compassionate patient care.
+        </p>
+
+        <p class="about__text">
+          We believe that trust, transparency, and continuous improvement are the
+          foundations of effective healthcare.
+        </p>
+
+        <!-- Experience Stats -->
+        <div class="about__stats">
+
+          <div class="about__stat">
+            <h3 class="about__number">15+</h3>
+            <span class="about__label">Years Experience</span>
+          </div>
+
+          <div class="about__stat">
+            <h3 class="about__number">20+</h3>
+            <span class="about__label">Medical Experts</span>
+          </div>
+
+          <div class="about__stat">
+            <h3 class="about__number">10k+</h3>
+            <span class="about__label">Patients Served</span>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+ <section id="doctors">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="section__header">
+      <span class="section__subtitle">Our Doctors</span>
+      <h2 class="section__title">
+        Meet Our Medical Specialists
+      </h2>
+      <p class="section__description">
+        Our team consists of experienced and dedicated professionals committed
+        to providing the highest standard of medical care.
+      </p>
+    </div>
+
+    <!-- Doctors Grid -->
+    <div class="doctors__grid">
+
+      <article class="doctor__card">
+        <div class="doctor__image">
+          <img src="assets/images/doctor-1.png" alt="Dr. John Smith - General Practitioner" />
+        </div>
+        <div class="doctor__info">
+          <h3 class="doctor__name">Dr. John Smith</h3>
+          <span class="doctor__role">General Practitioner</span>
+        </div>
+      </article>
+
+      <article class="doctor__card">
+        <div class="doctor__image">
+          <img src="assets/images/doctor-2.png" alt="Dr. Sarah Johnson - Cardiologist" />
+        </div>
+        <div class="doctor__info">
+          <h3 class="doctor__name">Dr. Sarah Johnson</h3>
+          <span class="doctor__role">Cardiologist</span>
+        </div>
+      </article>
+
+      <article class="doctor__card">
+        <div class="doctor__image">
+          <img src="assets/images/doctor-3.png" alt="Dr. Michael Lee - Laboratory Specialist" />
+        </div>
+        <div class="doctor__info">
+          <h3 class="doctor__name">Dr. Michael Lee</h3>
+          <span class="doctor__role">Laboratory Specialist</span>
+        </div>
+      </article>
+
+       <article class="doctor__card">
+        <div class="doctor__image">
+          <img src="assets/images/doctor-4.png" alt="Dr. Michael Lee - Laboratory Specialist" />
+        </div>
+        <div class="doctor__info">
+          <h3 class="doctor__name">Dr. Mariah James</h3>
+          <span class="doctor__role">Laboratory Specialist</span>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+ <section id="appointment">
+  <div class="container">
+    <div class="appointment">
+
+      <!-- Appointment Info -->
+      <div class="appointment__content">
+        <div class="section__header">
+          <span class="section__subtitle">Appointment</span>
+          <h2 class="section__title">
+            Book an Appointment
+          </h2>
+          <p class="section__description">
+            Schedule your visit with our medical professionals easily and quickly.
+          </p>
+        </div>
+      </div>
+
+      <!-- Appointment Form -->
+      <form class="appointment__form">
+
+        <div class="form__group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your full name" required />
+        </div>
+
+        <div class="form__group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" required />
+        </div>
+
+        <div class="form__group">
+          <label for="date">Appointment Date</label>
+          <input type="date" id="date" required />
+        </div>
+
+        <div class="form__group">
+          <label for="department">Department</label>
+          <select id="department" required>
+            <option value="">Select department</option>
+            <option>General Consultation</option>
+            <option>Cardiology</option>
+            <option>Laboratory</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn--primary">
+          Confirm Appointment
+        </button>
+
+      </form>
+
+    </div>
+  </div>
+</section>
+
+
+ <section id="testimonials">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="section__header">
+      <span class="section__subtitle">Testimonials</span>
+      <h2 class="section__title">
+        What Our Patients Say
+      </h2>
+      <p class="section__description">
+        Hear from patients who have experienced our professional care firsthand.
+      </p>
+    </div>
+
+    <!-- Testimonials Grid -->
+    <div class="testimonials__grid">
+
+      <article class="testimonial__card">
+        <p class="testimonial__text">
+          "The doctors were incredibly professional and compassionate. I felt
+          confident in every step of my treatment."
+        </p>
+        <div class="testimonial__author">
+          <img src="assets/images/patient-1.jpg" alt="Patient Jane Doe" />
+          <div>
+            <h3 class="testimonial__name">Jane Doe</h3>
+            <span class="testimonial__role">Patient</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial__card">
+        <p class="testimonial__text">
+          "Booking an appointment was easy, and the staff made me feel safe and
+          comfortable. Highly recommended."
+        </p>
+        <div class="testimonial__author">
+          <img src="assets/images/patient-2.jpg" alt="Patient Mark Lee" />
+          <div>
+            <h3 class="testimonial__name">Mark Lee</h3>
+            <span class="testimonial__role">Patient</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial__card">
+        <p class="testimonial__text">
+          "Excellent service and professional doctors. The clinic felt modern
+          and well-maintained."
+        </p>
+        <div class="testimonial__author">
+          <img src="assets/images/patient-3.jpg" alt="Patient Sarah Kim" />
+          <div>
+            <h3 class="testimonial__name">Sarah Kim</h3>
+            <span class="testimonial__role">Patient</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+  <section id="contact">
+  <div class="container">
+    <div class="contact">
+
+      <!-- Section Header -->
+      <div class="section__header">
+        <span class="section__subtitle">Contact Us</span>
+        <h2 class="section__title">Get in Touch</h2>
+        <p class="section__description">
+          Have questions or need assistance? Reach out to our clinic anytime.
+        </p>
+      </div>
+
+      <!-- Contact Content -->
+      <div class="contact__content">
+
+        <!-- Contact Info -->
+        <div class="contact__info">
+          <div class="contact__item">
+            <i class="ri-map-pin-line"></i>
+            <p>123 Hope Street, Lagos City, Nigeria</p>
+          </div>
+
+          <div class="contact__item">
+            <i class="ri-phone-line"></i>
+            <p>+234 705 123 4425</p>
+          </div>
+
+          <div class="contact__item">
+            <i class="ri-mail-line"></i>
+            <p>info@medcareclinic.com</p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact__form">
+
+          <div class="form__group">
+            <label for="contact-name">Full Name</label>
+            <input type="text" id="contact-name" placeholder="Enter your name" required />
+          </div>
+
+          <div class="form__group">
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email" placeholder="Enter your email" required />
+          </div>
+
+          <div class="form__group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" rows="5" placeholder="Write your message" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary">
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer id="footer">
+  <div class="container">
+    <div class="footer">
+
+      <!-- Brand Info -->
+      <div class="footer__brand">
+        <a href="#" class="footer__logo">MedCare</a>
+        <p class="footer__text">
+          Providing trusted and compassionate healthcare services with a focus
+          on patient well-being.
+        </p>
+      </div>
+
+      <!-- Footer Links -->
+      <div class="footer__links">
+        <h3 class="footer__title">Quick Links</h3>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#doctors">Doctors</a></li>
+          <li><a href="#appointment">Appointment</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer__contact">
+        <h3 class="footer__title">Contact</h3>
+        <p><i class="ri-map-pin-line"></i> 123 Health Street, Wellness City</p>
+        <p><i class="ri-phone-line"></i> +234 800 123 4567</p>
+        <p><i class="ri-mail-line"></i> info@medcareclinic.com</p>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer__bottom">
+      <p>
+        © 2026 MedCare Clinic. All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+
+  <!-- Content will come later -->
+
+  <!-- ScrollReveal -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <!-- Main JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
